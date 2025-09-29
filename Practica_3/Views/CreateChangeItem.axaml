@@ -1,0 +1,20 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Practica_3.CreateChangeItem"
+        Title="CreateChangeItem">
+	<Grid RowDefinitions="Auto, Auto, Auto, Auto, Auto, Auto, Auto, Auto" Margin="10" ColumnDefinitions="Auto, *">
+		<TextBlock Text="Название:" Grid.Row="0"/>
+		<TextBox Grid.Row="2" Name="NameText" Width="300" Text="{Binding Name}" />
+		
+		<TextBlock Text="Цена:" Grid.Row="3"/>
+		<TextBox Grid.Row="4" Name="PriceText" Text="{Binding Price}" />
+		
+		<TextBlock Text="Описание:" Grid.Row="5"/>
+		<TextBox Grid.Row="6" Name="DescriptionText" Text="{Binding Description}" />
+
+		<Button Content="Сохранить" Margin="40 20 0 0" Grid.Row="7" HorizontalAlignment="Left" Click="Button_Click30"/>
+	</Grid>
+</Window>

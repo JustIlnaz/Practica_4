@@ -1,0 +1,26 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+		xmlns:vm="using:Practica_3.ViewModels"
+		x:DataType="vm:MainWindowViewModel"
+        x:Class="Practica_3.Views.UsersWindowControl">
+
+	<Grid RowDefinitions="*,Auto">
+		<DataGrid IsReadOnly="True" DoubleTapped="DataGrid_DoubleTapped" x:Name="MainDataGrid" Grid.Row="0">
+			<DataGrid.Columns>
+				<DataGridTextColumn Header="ФИО" Binding="{Binding User.FullName}" />
+				<DataGridTextColumn Header="Номер телефона" Binding="{Binding User.PhoneNumber}" />
+				<DataGridTextColumn Header="Описание" Binding="{Binding User.Description}" />
+				<DataGridTextColumn Header="Login1" Binding="{Binding Login1}" />
+				<DataGridTextColumn Header="Password" Binding="{Binding Password}" />
+			</DataGrid.Columns>
+		</DataGrid>
+
+		<StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="10" Grid.Row="1">
+			<Button Click="Button_Click" Margin="0 0 10 0">Добавить пользователя</Button>
+			<!--<Button Click="Button_Click_1">Удалить пользователя</Button>-->
+		</StackPanel>
+	</Grid>	
+</UserControl>

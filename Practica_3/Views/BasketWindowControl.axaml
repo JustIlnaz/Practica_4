@@ -1,0 +1,23 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+		xmlns:vm="using:Practica_3.ViewModels"
+		x:DataType="vm:MainWindowViewModel"
+        x:Class="Practica_3.Views.BasketWindowControl">
+	
+	<Grid RowDefinitions="*,Auto">
+		<DataGrid IsReadOnly="True" DoubleTapped="DataGrid_DoubleTapped2" x:Name="DataBasket" Grid.Row="0">
+			<DataGrid.Columns>
+				<DataGridTextColumn Header="Покупатель" Binding="{Binding User.FullName}"/>
+				<DataGridTextColumn	Header="Товар" Binding="{Binding Item.Name}"/>
+				<DataGridTextColumn Header="Количество" Binding="{Binding Count}"/>	
+			</DataGrid.Columns>
+		</DataGrid>
+
+		<StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="10" Grid.Row="1">
+			<Button Click="Button_Click_7">Добавить</Button>
+		</StackPanel>
+	</Grid>
+</UserControl>

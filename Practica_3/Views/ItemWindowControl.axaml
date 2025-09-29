@@ -1,0 +1,22 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+		xmlns:vm="using:Practica_3.ViewModels"
+		x:DataType="vm:MainWindowViewModel"
+        x:Class="Practica_3.Views.ItemWindowControl">
+  <Grid RowDefinitions="*,Auto">
+	  <DataGrid IsReadOnly="True" DoubleTapped="DataGrid_DoubleTapped1" x:Name="DataItems" Grid.Row="0">
+		  <DataGrid.Columns>
+			  <DataGridTextColumn Header="Название" Binding="{Binding Name}" />
+			  <DataGridTextColumn Header="Цена" Binding="{Binding Price}" />
+			  <DataGridTextColumn Header="Описание" Binding="{Binding Description}" />
+		  </DataGrid.Columns>
+	  </DataGrid>
+
+	  <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="10" Grid.Row="1">
+		  <Button Click="Button_Click_5" Margin="0 0 10 0">Добавить</Button>
+	  </StackPanel>
+  </Grid>
+</UserControl>
